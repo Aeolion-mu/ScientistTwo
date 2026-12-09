@@ -1,0 +1,14 @@
+{
+  "default_backend": "local",
+  "hosts": {
+    "example_gpu": {
+      "name": "example_gpu",
+      "host": "your.compute.server.example.com",
+      "port": 22,
+      "user": "researcher",
+      "key_path": "~/.ssh/id_ed25519",
+      "remote_workdir": "/home/researcher/scientist_two_runs",
+      "notes": "Copy this file to config/remote_hosts.json (gitignored) and fill in your real SSH compute host."
+    }
+  }
+}

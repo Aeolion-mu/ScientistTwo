@@ -1,0 +1,27 @@
+# Python / uv / pytest
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# macOS
+.DS_Store
+
+# ScientistTwo runtime logs & generated experiment artifacts
+tasks/*/logs/
+*.log
+*.tmp
+
+# Local personal SSH compute registry & secrets (keep config/remote_hosts.example.json tracked instead)
+config/remote_hosts.json
+.env
+.env.*
+*.pem
+*.key
+
+# Reference PDFs & local temporary smoke fixtures
+ScientistTwo.pdf
+tasks/smoke_m5_m6/
